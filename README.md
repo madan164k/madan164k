@@ -1,213 +1,135 @@
-# Hi, I'm Madan Lal 👋
+# ⚡ Madan Lal
 
 <div align="center">
 
-### 🤖 Agentic AI Engineer | Multi-Agent Systems | AI Automation
+### 🤖 Agentic AI Builder | RAG Systems | AI Automation Engineer (Learning Phase)
 
-Building production-grade AI agents, RAG systems, and autonomous workflows with LangGraph, LangChain, FastAPI, and Vector Databases.
-
-🌐 Portfolio: https://portfolio-website-three-omega.vercel.app/
-
-💼 LinkedIn: https://linkedin.com/in/madanlal-agenticai/
-
-📧 Email: madanlalmegh2@gmail.com
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00FF9D&center=true&vCenter=true&width=700&lines=Building+Agentic+AI+Systems;LangGraph+%7C+LangChain+%7C+RAG+Pipelines;FastAPI+%7C+FAISS+%7C+Ollama;Learning+Production+AI+Engineering" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🧠 What I Do
 
-I am an IT undergraduate and aspiring Agentic AI Engineer focused on designing intelligent systems that can reason, retrieve information, use tools, and collaborate autonomously.
+I build **AI systems that think, retrieve, and automate workflows** using modern LLM tooling.
 
-My primary interests include:
+Currently focused on:
 
-- 🤖 Agentic AI & Multi-Agent Systems
-- 🧠 LangGraph & LangChain
+- 🤖 Agentic AI systems (LangGraph-based workflows)
 - 🔗 Retrieval-Augmented Generation (RAG)
-- ⚡ AI Automation & Workflow Orchestration
-- 📊 Vector Databases & Semantic Search
-- 🚀 FastAPI Backend Development
-- 🐳 Docker & Production AI Deployment
-
-I enjoy transforming business workflows into intelligent AI systems that improve productivity, decision-making, and automation.
+- ⚙️ AI automation pipelines
+- 🧠 LLM integration (Ollama + APIs)
+- ⚡ Backend AI systems using FastAPI
+- 📦 Vector databases (FAISS)
 
 ---
 
-## 🎯 Current Focus
+## 🚀 Current Build Focus
 
-- Building Enterprise RAG Applications
-- Developing Multi-Agent AI Systems
-- AI HR Recruitment Agent SaaS
-- FastAPI + LangGraph Production Systems
-- Local AI Applications with Ollama
-- Open Source AI Engineering
-
----
-
-## ⚡ Specializations
-
-### Agentic AI
-
-- Multi-Agent Systems
-- LangGraph Workflows
-- Tool Calling
-- Agent Orchestration
-- Autonomous Decision Systems
-
-### RAG Systems
-
-- Document Ingestion
-- Semantic Search
-- Retrieval Pipelines
-- FAISS
-- Qdrant
-
-### Backend Engineering
-
-- FastAPI
-- REST APIs
-- PostgreSQL
-- Docker
-- Authentication
-
-### AI & Machine Learning
-
-- Python
-- Scikit-Learn
-- TensorFlow
-- PyTorch
-- NLP
+```text
+🧠 Multi-Agent AI Systems
+📄 RAG Chatbots (Document Intelligence)
+⚙️ AI Automation Workflows
+📊 Resume → Job Matching Systems
+🤖 Local LLM Applications (Ollama)
+```
 
 ---
 
 ## 🛠 Tech Stack
 
-### Programming
+### 🧑‍💻 Core
+- Python
+- SQL
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Agentic AI
-
-![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-000000?style=for-the-badge)
-
-### Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-000000?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-000000?style=for-the-badge)
-
-### AI Models
-
-- Gemini
+### 🤖 AI / LLM Engineering
+- LangChain
+- LangGraph
+- FAISS
 - Ollama
-- Qwen
-- DeepSeek
-- Open Source LLMs
+- Scikit-learn
 
-### Deployment
+### ⚙️ Backend
+- FastAPI
+- REST APIs
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Frontend
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### 🎨 UI / Tools
+- Streamlit
+- Git + GitHub
+- VS Code
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 Featured Projects
 
 ### 🧠 Agentic RAG Chatbot
+> A modular RAG system using LangGraph for document-based AI interaction.
 
-Production-grade RAG chatbot built using LangGraph and LangChain.
+- Multi-step retrieval pipeline
+- LangGraph workflow orchestration
+- Context-aware responses
 
-#### Features
-
-- Multi-Agent Architecture
-- Document Retrieval
-- Semantic Search
-- Context-Aware Responses
-- FastAPI Integration
-
-🔗 Repository:
-https://github.com/madan-genai/agentic-rag-chatbot-langgraph-groq
-
----
-
-### 👔 AI HR Recruitment Agent
-
-Production AI recruitment platform that:
-
-- Parses resumes automatically
-- Matches candidates to job descriptions
-- Ranks applicants
-- Generates interview questions
-- Automates HR workflows
-
-#### Tech
-
-- LangGraph
-- FastAPI
-- Gemini
-- FAISS
-- PostgreSQL
+🔗 https://github.com/madan-genai/agentic-rag-chatbot-langgraph-groq
 
 ---
 
 ### 🤖 AI Automation Workflows
+> Experimental AI agents for automating tasks and workflows.
 
-Autonomous AI agents for task automation and workflow orchestration.
+- LangChain-based agents
+- Tool usage pipelines
+- Automation experiments
 
-#### Features
-
-- Multi-Step Reasoning
-- Tool Usage
-- API Integrations
-- Autonomous Execution
-
-🔗 Repository:
-https://github.com/madan-genai/ai-automation-agents-workflows
+🔗 https://github.com/madan-genai/ai-automation-agents-workflows
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madan-genai&show_icons=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api?username=madan-genai&show_icons=true&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madan-genai&layout=compact&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madan-genai&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 What I'm Building Next
 
-- Build 10 Production Agentic AI Projects
-- Launch an AI SaaS Product
-- Master Multi-Agent Systems
-- Contribute to Open Source AI
-- Become an AI Engineer
+```text
+🚀 AI HR Recruitment Agent (SaaS system)
+🧠 Multi-Agent Research Assistant
+⚙️ Production RAG Platform
+🤖 Autonomous AI Workflows
+```
 
 ---
 
-## 🤝 Open to Collaborate
+## 📈 Learning Path
 
-I am interested in collaborating on:
+- Mastering Agentic AI design patterns
+- Building production RAG systems
+- Improving backend system architecture
+- Moving toward AI SaaS development
 
-- Agentic AI Projects
-- Multi-Agent Systems
+---
+
+## 🤝 Collaboration
+
+Open to collaborating on:
+
+- AI Agent Systems
 - RAG Applications
-- AI Automation Platforms
-- Open Source AI Tools
+- AI Automation Tools
+- Open-source AI Projects
 
 ---
 
 <div align="center">
 
-### 🚀 Building the Future with Agentic AI
+## ⚡ Building the future with Agentic AI
 
 </div>
