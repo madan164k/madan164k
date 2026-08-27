@@ -1,9 +1,9 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d9488&height=190&section=header&text=Madan%20Lal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20%26%20AI%20Systems%20Engineer&descFontSize=18&descColor=2dd4bf" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d9488&height=190&section=header&text=Madan%20Lal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20and%20AI%20Systems%20Engineer&descFontSize=18&descColor=2dd4bf" width="100%" />
 
   <a href="https://portfolio-website-9obx.vercel.app/" target="_blank">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=🤖+Agentic+AI+Workflows+%26+LangGraph+StateGraphs;⚡+Production-Ready+RAG+Microservices;🔍+Headless+Web+Crawling+with+Playwright+%26+Qdrant;🚀+Containerized+Backends+with+FastAPI+%26+Redis" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=🤖+Agentic+AI+Workflows+and+LangGraph+StateGraphs;⚡+Production-Ready+RAG+Microservices;🔍+Headless+Web+Crawling+with+Playwright+and+Qdrant;🚀+Containerized+Backends+with+FastAPI+and+Redis" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -64,11 +64,11 @@
 
 ### 🐳 DevOps, Frontend & Machine Learning
 <p>
-  <img src="https://img.shields.io/badge/Docker_&_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Docker_and_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=020617" />
   <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=020617" />
   <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=020617" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=020617" />
-  <img src="https://img.shields.io/badge/Git_&_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Git_and_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=020617" />
 </p>
 
 </div>
