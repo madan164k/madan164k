@@ -30,7 +30,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" alt="AI Engineering" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" alt="Agentic AI Engineering" width="310" src="https://media.giphy.com/media/YYW0hHizzIOrlhimPG/giphy.gif" />
 
 🎯 **Agentic AI & AI Systems Engineer** specializing in deterministic state graphs, table-aware RAG pipelines, and containerized microservices.  
 🚀 **Mission:** Building production AI workflows that reason through structured state, maintain sub-second retrieval, and avoid context fatigue.  
