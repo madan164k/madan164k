@@ -160,17 +160,18 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 📊 GitHub Analytics
+## 📊 Live GitHub Activity
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=madan164k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&custom_title=⚡%20Madan's%20GitHub%20Stats&title_color=2DD4BF&icon_color=2DD4BF&text_color=94A3B8&bg_color=020617" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madan164k&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=2DD4BF&text_color=94A3B8&icon_color=2DD4BF" />
-</div>
 
-<br/>
+  <img src="https://komarev.com/ghpvc/?username=madan164k&color=0D9488&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=madan164k&bg_color=020617&color=2DD4BF&line=0D9488&point=FFFFFF&area=true&hide_border=true&custom_title=🔥%20Contribution%20Activity" width="96%" />
+  <br/><br/>
+
+  <a href="https://github.com/madan164k" target="_blank">
+    <img src="https://ghchart.rshah.org/0D9488/madan164k" alt="Madan Lal GitHub Contributions" width="100%" />
+  </a>
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
