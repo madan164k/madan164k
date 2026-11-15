@@ -192,8 +192,8 @@
 <a href="mailto:madanlalmegh2@gmail.com">
   <img src="https://img.shields.io/badge/Email-madanlalmegh2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" />
 </a>
-<a href="https://wa.me/923292861251" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-03292861251-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020617" />
+<a href="https://wa.me/923413607548" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-03413607548-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020617" />
 </a>
 
 <br/><br/>
