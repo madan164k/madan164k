@@ -7,7 +7,7 @@
   </a>
 
   <p align="center">
-    <a href="https://portfolio-website-9obx.vercel.app/" target="_blank">
+    <a href="https://madan-portfolio-azure.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0d9488?style=for-the-badge&logoColor=white&labelColor=020617" alt="Live Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/madanlal-agenticai/" target="_blank">
@@ -180,7 +180,7 @@
 
 <div align="center">
 
-<a href="https://portfolio-website-9obx.vercel.app/" target="_blank">
+<a href="https://madan-portfolio-azure.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-portfolio--website--9obx.vercel.app-0d9488?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617" />
 </a>
 <a href="https://www.linkedin.com/in/madanlal-agenticai/" target="_blank">
