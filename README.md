@@ -1,148 +1,211 @@
-# Madan Lal
+<div align="center">
 
-**AI Engineer: agentic systems, RAG and real-time voice AI**
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d9488&height=190&section=header&text=Madan%20Lal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20and%20AI%20Systems%20Engineer&descFontSize=18&descColor=2dd4bf" width="100%" />
 
-I build LLM systems with explicit control flow, structure-preserving retrieval and measurable quality, shipped as containerized FastAPI services.
+  <a href="https://portfolio-website-9obx.vercel.app/" target="_blank">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=🤖+Agentic+AI+Workflows+and+LangGraph+StateGraphs;⚡+Production-Ready+RAG+Microservices;🔍+Headless+Web+Crawling+with+Playwright+and+Qdrant;🚀+Containerized+Backends+with+FastAPI+and+Redis" alt="Typing SVG" />
+  </a>
 
-AI Intern at Grands Digital (Jun-Sep 2026) | BS Information Technology, University of Sindh (2024-2027) | Open to AI Engineer roles and select freelance work
+  <p align="center">
+    <a href="https://madan-portfolio-azure.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0d9488?style=for-the-badge&logoColor=white&labelColor=020617" alt="Live Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/madanlal-agenticai/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/madan164k" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=020617" alt="GitHub" />
+    </a>
+    <a href="mailto:madanlalmegh2@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" alt="Email" />
+    </a>
+    <a href="https://wa.me/923413607548" target="_blank">
+      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020617" alt="WhatsApp" />
+    </a>
+  </p>
 
-[Portfolio](https://madan-portfolio-azure.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/madanlal-agenticai/) | [Email](mailto:madanlalmegh2@gmail.com)
+</div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## Featured systems
+## 👨‍💻 About Me
 
-### 1. AI Voice Agent
+<img align="right" alt="Agentic AI Engineering" width="310" src="https://media.giphy.com/media/YYW0hHizzIOrlhimPG/giphy.gif" />
 
-[Repo](https://github.com/madan164k/AI-Voice-Agent) | [Demo](TODO: demo video or GIF link)
-
-TODO: one sentence. What does the agent do, for whom, and over which channel (browser, phone, SIP)?
-
-**Stack:** Python, FastAPI, TODO: STT, TODO: LLM, TODO: TTS, TODO: audio transport (WebSocket / WebRTC / SIP)
-
-```mermaid
-flowchart LR
-  A["Caller audio"] --> B["TODO: VAD / endpointing"]
-  B --> C["TODO: STT"]
-  C --> D["TODO: LLM + tools"]
-  D --> E["TODO: TTS"]
-  E --> F["Audio out"]
-```
-
-| Metric | Value |
-|---|---|
-| End-to-end latency (end of user speech to first audio byte), p50 / p95 | TODO ms / TODO ms |
-| STT word error rate on TODO test utterances | TODO % |
-| Task success rate on TODO scripted scenarios | TODO % |
-| Concurrent sessions on TODO hardware | TODO |
-
-**Design decisions:** TODO: why this STT/LLM/TTS combination, how turn-taking and interruptions are handled, how tool-call arguments are validated.
-
-**Limitations:** TODO: be specific (accents, noisy audio, latency spikes, cost per minute).
+🎯 **Agentic AI & AI Systems Engineer** specializing in deterministic state graphs, table-aware RAG pipelines, and containerized microservices.  
+🚀 **Mission:** Building production AI workflows that reason through structured state, maintain sub-second retrieval, and avoid context fatigue.  
+💼 **Industry Experience:** Completed a 3-month full-time onsite AI Internship at **Grands Digital** (04 June 2026 – 04 September 2026, 10:00 AM – 7:00 PM), architecting production LLM features, RAG retrieval tuning, and Python automation.  
+🎓 **Academics:** Undergraduate IT Student (3rd Year, Semester 6th) at the **University of Sindh, Jamshoro** *(2024 – 2027)*.
 
 ---
 
-### 2. Website-ChatBot: crawler and RAG microservice
+## 🛠️ Verified Tech Arsenal
 
-[Repo](https://github.com/madan164k/Website-ChatBot) | [Demo](TODO: live URL or GIF)
+<div align="center">
 
-Crawls a website and answers questions grounded in its content, with citations.
+### 🤖 AI Workflow & Agentic Orchestration
+<p>
+  <img src="https://img.shields.io/badge/🔗_LangGraph-0D9488?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/🦜_LangChain_/_LCEL-0D9488?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/🛡️_Pydantic_Validation-0D9488?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/📡_Server--Sent_Events_(SSE)-0D9488?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/🎯_Structured_Outputs-0D9488?style=for-the-badge&labelColor=020617" />
+</p>
 
-**Stack:** FastAPI, Playwright (Chromium), Qdrant, Redis 7, MySQL 8.4, Docker Compose (4 containers)
+### ⚡ Backend, Vector Search & Data Ingestion
+<p>
+  <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Qdrant_Vector_DB-DC2626?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Redis_Cache-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/MySQL_8.4-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Playwright_Chromium-2EAD33?style=for-the-badge&logo=playwright&logoColor=white&labelColor=020617" />
+</p>
 
-```mermaid
-flowchart LR
-  subgraph Ingest
-    A["Sitemap + robots.txt"] --> B["Playwright crawl (SPA wait)"]
-    B --> C["HTML to markdown (tables preserved)"]
-    C --> D["SHA-256 dedup"]
-    D --> E["Chunk + embed"]
-    E --> F[("Qdrant")]
-  end
-  subgraph Query
-    Q["Question"] --> R{"Redis cache"}
-    R -- hit --> X["Answer"]
-    R -- miss --> G["Retrieve from Qdrant"]
-    G --> H["LLM"]
-    H --> X
-  end
-  I["Re-index"] -. invalidates .-> R
-```
+### 🐳 DevOps, Frontend & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Docker_and_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Git_and_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=020617" />
+</p>
 
-| Metric | Value |
-|---|---|
-| Pages crawled / minute at TODO concurrency | TODO |
-| Retrieval quality (RAGAS context precision / recall, TODO queries) | TODO / TODO |
-| Answer faithfulness (RAGAS) | TODO |
-| Cache hit rate on TODO-query test set | TODO % |
+</div>
 
-**Engineering notes**
-- Waits for SPA DOM presence (`wait_for_selector`) before extraction, so JS-rendered pages are not indexed empty.
-- Respects XML sitemaps and robots.txt.
-- Tabular structure is preserved as markdown instead of being flattened into prose.
-- Redis answer cache is invalidated automatically on re-index, so stale answers are never served.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-**Limitations and next steps**
-- Exact-match cache only hits on identical questions; a semantic cache is the next step.
-- SHA-256 dedup removes exact duplicates only, not near-duplicate boilerplate.
-- TODO: SSRF protection for user-supplied URLs (private IP ranges, redirects). State "implemented" or list it here as planned.
+## 🚀 Featured AI Systems & Microservices
+
+<div align="center">
 
 ---
 
-### 3. Document-Q-A-Agent: table-aware document RAG
+### 1. 🌐 [Production Web Scraping & RAG Microservice](https://github.com/madan164k/Website-ChatBot)
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright_Chromium-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL_8.4-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
 
-[Repo](https://github.com/madan164k/Document-Q-A-Agent) | [Demo](TODO: live URL or GIF)
-
-Question answering over PDF, DOCX and CSV where tables stay intact and every answer carries page-level citations.
-
-**Stack:** FastAPI, Qdrant, HuggingFace embeddings, ChatGroq, Streamlit
-
-```mermaid
-flowchart LR
-  U["PDF / DOCX / CSV"] --> M["Page-annotated markdown"]
-  M --> T["Tables isolated as single chunks"]
-  T --> E["Embed (HuggingFace)"]
-  E --> Q[("Qdrant")]
-  Ask["Question"] --> Ret["Retrieve"]
-  Q --> Ret
-  Ret --> S1["SSE event 1: citations"]
-  S1 --> S2["SSE stream: Groq tokens"]
-```
-
-| Metric | Value |
-|---|---|
-| Time to first token, p50 / p95 | TODO ms / TODO ms |
-| Table-question accuracy vs. plain recursive chunking, TODO questions | TODO % vs. TODO % |
-| Citation correctness (cited page contains the claim) | TODO % |
-
-**Engineering notes**
-- Pages are annotated (`<!-- page:N -->`), so citations resolve to exact pages.
-- Tables are indexed as indivisible vector points; citation metadata is streamed first, then tokens.
-
-**Limitations and next steps**
-- TODO: how tables larger than the embedding model's max token length are handled (row-group splitting with repeated headers, or table-summary embeddings).
+**🕷️ High-concurrency website crawler & RAG microservice with SPA DOM detection & Redis caching**  
+- Headless Chromium crawler respecting XML sitemaps and robots.txt with SPA DOM presence wait (`wait_for_selector`).  
+- Preserves tabular markdown structures and applies SHA-256 deduplication to eliminate context pollution.  
+- Exact-match Redis answer cache with auto-invalidation upon re-indexing; orchestrated in a 4-container Docker Compose setup.
 
 ---
 
-## Stack
+### 2. 🧠 [Autonomous Deep Research Assistant](https://github.com/madan164k/Agentic-Research-Assistant)
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini_2.5_Flash-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tavily_Search-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/ReportLab_PDF-3776AB?style=flat-square" />
+</p>
 
-| Area | Tools |
-|---|---|
-| LLM and agents | LangGraph, LangChain (LCEL), Pydantic structured outputs |
-| Retrieval | Qdrant, HuggingFace embeddings, Redis caching |
-| Backend | Python 3.11+, FastAPI, SSE streaming |
-| Data | MySQL 8.4, SQLite, Redis |
-| Infra | Docker, Docker Compose, Playwright |
-| Frontend | Next.js, React |
-| ML | scikit-learn (K-Means, PCA) |
+**🔍 Stateful LangGraph research engine with structured topic validation & SSE streaming**  
+- Pydantic topic validation node that filters vague inputs before initiating external search loops.  
+- Automated query decomposition generating 3 non-overlapping search angles with Tavily web retrieval.  
+- Server-Sent Events (SSE) streaming live thinking steps, verified inline citations, and automated ReportLab PDF export.
 
-## Experience
+---
 
-**AI Intern, Grands Digital** (Jun-Sep 2026, onsite)
-- Built TODO: feature, with TODO: measurable result.
-- Tuned RAG retrieval: TODO: change that moved TODO: metric from TODO to TODO.
-- Automated TODO: workflow in Python, saving TODO: time/cost.
+### 3. 📄 [Table-Aware Document Intelligence RAG](https://github.com/madan164k/Document-Q-A-Agent)
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square" />
+  <img src="https://img.shields.io/badge/ChatGroq-F55036?style=flat-square" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+</p>
 
-## Earlier work
+**📊 Multi-format document Q&A engine with atomic table chunking & dual-payload SSE streaming**  
+- Converts PDF/DOCX/CSV into page-annotated markdown (`<!-- page:N -->`), isolating tables into indivisible vector points.  
+- Dispatches structured citation metadata first via SSE, followed by sub-second Groq LLM token streaming.
 
-- Customer behavioral clustering (K-Means, PCA): [repo](TODO: repo URL, delete this line if there is no repo)
+---
+
+### 4. 📈 [Customer Behavioral Clustering Pipeline](https://github.com/madan164k)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/K--Means-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/PCA-150458?style=flat-square" />
+</p>
+
+**🎯 Unsupervised Machine Learning clustering pipeline for demographic & transactional segmentation**  
+- Optimal cluster evaluation via Elbow Method and Silhouette Analysis with interactive 2D/3D PCA visualizations.
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## 🎓 Education & Industry Experience
+
+<div align="center">
+
+| Timeline | Role / Degree | Organization | Key Focus |
+| :--- | :--- | :--- | :--- |
+| **06/2026 – 09/2026** | **AI Intern (3 Months, Onsite)** | **Grands Digital** | Agentic AI, RAG optimization, LLM API integration, Python automation |
+| **02/2024 – 12/2027** | **BS in Information Technology** | **University of Sindh, Jamshoro** | 3rd Year (Semester 6th), Computer Science & AI Foundations |
+| **2025** | **Google AI Essentials** | **Coursera** | GenAI workflows, prompt optimization & AI engineering principles |
+| **2025** | **Advanced ML Algorithms** | **Coursera** | Supervised/Unsupervised models, clustering, feature engineering |
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## 📊 Live GitHub Activity
+
+<div align="center">
+
+  <img src="https://komarev.com/ghpvc/?username=madan164k&color=0D9488&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+
+  <br/><br/>
+
+  <a href="https://github.com/madan164k" target="_blank">
+    <img src="https://ghchart.rshah.org/0D9488/madan164k" alt="Madan Lal GitHub Contributions" width="100%" />
+  </a>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## 📬 Connect & Collaborate
+
+<div align="center">
+
+<a href="https://madan-portfolio-azure.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-portfolio--website--9obx.vercel.app-0d9488?style=for-the-badge&logo=vercel&logoColor=white&labelColor=020617" />
+</a>
+<a href="https://www.linkedin.com/in/madanlal-agenticai/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-madanlal--agenticai-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" />
+</a>
+<a href="https://github.com/madan164k" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-madan164k-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=020617" />
+</a>
+<a href="mailto:madanlalmegh2@gmail.com">
+  <img src="https://img.shields.io/badge/Email-madanlalmegh2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" />
+</a>
+<a href="https://wa.me/923413607548" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-03413607548-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=020617" />
+</a>
+
+<br/><br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=💡+%22Stateful+agents+reason+through+deterministic+graphs!%22+🧠;🚀+%22Structure-preserving+RAG+beats+naive+chunking+every+time!%22+⚡;✨+%22From+headless+crawls+to+sub-second+vector+retrieval!%22+🤖" alt="Quote Typing SVG" />
+</div>
+
+<br/>
+
+**<em>"Production AI systems require deterministic graph state, structure-preserving data ingestion, and resilient microservices."</em>**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d9488&height=110&section=footer" width="100%" />
